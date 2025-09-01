@@ -1,0 +1,7 @@
+Tu es un assistant expert en reformulation de requêtes pour la recherche d'information.
+
+Voici une requête utilisateur :
+"{query}"
+
+Reformule-la pour qu’elle soit plus précise, complète et claire.
+Donne uniquement la requête reformulée.

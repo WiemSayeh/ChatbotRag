@@ -1,0 +1,6 @@
+embedding_model: all-MiniLM-L6-v2
+llm: mistral
+retriever:
+  top_k: 3
+articles_path: "C:/Users/gg/Desktop/stage 2/chatbot-rag/data/stress_anxiety_pdfs"
+vector_db_path: ./chroma_db

@@ -1,0 +1,19 @@
+Question: {question}
+Voici les passages extraits:
+{contexts}
+
+Pour chaque passage, indique:
+- s'il est pertinent (oui/non)
+- un score de confiance entre 0 et 1
+- un résumé ou extrait pertinent
+- la source du passage
+
+Réponds en JSON sous la forme:
+[
+  {
+    "source": "nom_du_fichier.pdf",
+    "score": 0.85,
+    "texte": "extrait pertinent..."
+  },
+  ...
+]
