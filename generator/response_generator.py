@@ -3,7 +3,7 @@ from utils.ollama_client import call_ollama
 def generate_answer(
         question: str,
         context_passages: list,
-        model: str = "qwen2.5:latest"  # ← par défaut Qwen 2.5
+        model: str = "Mistral"  # ← par défaut Qwen 2.5
     ) -> str:
     """
     Generate an answer using the validated context passages.
